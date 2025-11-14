@@ -1,0 +1,14 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: www-leadmetadata-org
+  title: LeadMetadata Website
+  description: Documentation website for LeadMetadata service
+  tags:
+    - documentation
+    - html
+spec:
+  type: website
+  lifecycle: production
+  owner: group:default/lead-services
